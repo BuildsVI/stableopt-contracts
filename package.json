@@ -1,0 +1,19 @@
+{
+  "name": "stableopt-contracts",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy:testnet": "npx hardhat run script/deploy.js --network baseSepolia",
+    "deploy:mainnet": "npx hardhat run script/deploy.js --network base",
+    "start": "node api-server.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^17.3.1",
+    "hardhat": "^2.28.6"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
